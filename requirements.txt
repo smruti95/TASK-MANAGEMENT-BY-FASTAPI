@@ -1,0 +1,19 @@
+fastapi # ASGI framework
+uvicorn # ASGI server
+sqlalchemy # ORM
+alembic # Database migrations
+python-dotenv # Environment variables
+python-multipart # File uploads
+pydantic # Data validation
+pydantic-settings # Settings management
+passlib # Password hashing
+bcrypt==4.0.1 # Password hashing (pinned for passlib compatibility)
+python-jose # JWT
+pyjwt # JWT
+psycopg2-binary # PostgreSQL database adapter
+marshmallow # Object serialization
+marshmallow-sqlalchemy # SQLAlchemy integration
+email-validator # Email validation
+slowapi # Rate limiting
+
+
